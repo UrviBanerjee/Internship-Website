@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><title>About Me | Urvi Banerjee</title>
+<style>
+.wrap{display:grid;grid-template-columns:minmax(260px,420px) 1fr;gap:6vw;padding:70px 5vw}
+.stick{position:sticky;top:90px;align-self:start}
+.stick .ph{aspect-ratio:4/5}
+.big{font-size:clamp(44px,7vw,92px);margin:8px 0 30px}
+.big em{color:var(--orange);font-style:normal}
+h2{font-size:30px;margin:54px 0 14px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;margin-top:10px}
+.facts div{border-top:1px solid var(--rule);padding:14px 0}
+.facts b{display:block;font:500 12px "IBM Plex Mono",monospace;color:var(--orange);text-transform:uppercase;letter-spacing:.06em}
+.path{display:flex;gap:0;margin:18px 0 8px;overflow-x:auto}
+.path div{flex:1;min-width:170px;padding:16px 18px 18px 0;border-top:3px solid var(--rule);position:relative}
+.path div::before{content:"";position:absolute;top:-3px;left:0;height:3px;width:0;background:var(--orange);transition:width 1.1s ease}
+.path.on div::before{width:100%}.path div:nth-child(2)::before{transition-delay:.5s}.path div:nth-child(3)::before{transition-delay:1s}
+.path b{display:block;font:500 12px "IBM Plex Mono",monospace;color:var(--mute)}
+.str{border-top:1px solid var(--rule);padding:18px 0;display:grid;grid-template-columns:190px 1fr;gap:20px}
+.str h3{font-size:20px}.str p{margin:0}
+@media(max-width:820px){.wrap{grid-template-columns:1fr}.stick{position:static}.facts,.str{grid-template-columns:1fr}}
+</style></head><body><main><div class="wrap">
+<aside class="stick"><figure class="ph"><img src="images/about.jpg" alt="Urvi Banerjee" onerror="this.remove()">Add a professional photo<br>images/about.jpg</figure></aside>
+<article>
+<p class="mono">About me</p>
+<h1 class="big">I like knowing <em>how things work.</em></h1>
+<p>I am a senior at Champaign Central High School, and I spend my internship doing research in computer engineering at Grainger. What drives me is solving problems that do not have an obvious answer, and the feeling when code that failed ten times finally runs. I am especially drawn to security, because the programs I write can protect real people's information.</p>
+<div class="facts">
+<div><b>Education</b>Champaign Central High School, Class of 2027</div>
+<div><b>Completed</b>AP Computer Science A and AP Physics</div>
+<div><b>Leadership</b>FBLA (Future Business Leaders of America)</div>
+<div><b>Works with</b>Ning Luo at Grainger</div></div>
+
+<h2>How my interests changed</h2>
+<p>I came into senior year exploring several career paths. AP Computer Science A showed me that I enjoy writing code, and AP Physics showed me how much I like reasoning about how systems behave. The internship made it clear: I want to work in computer engineering, where those two meet.</p>
+<div class="path rv"><div><b>BEFORE</b>Exploring many careers (business, general engineering, and technology)</div><div><b>THEN</b>AP CSA and AP Physics</div><div><b>NOW</b>Research in computer engineering</div></div>
+
+<h2>Strengths</h2>
+<div class="str rv"><h3>Persistence</h3><p>When my EMP project would not run, I kept tracing errors until it worked.</p></div>
+<div class="str rv"><h3>Initiative</h3><p>I wrote my own proposal for an application where MCP could be used.</p></div>
+<div class="str rv"><h3>Adaptability</h3><p>I went from beginner Python to C++ and secure computation tools in a few weeks.</p></div>
+<div class="str rv"><h3>Leadership and teamwork</h3><p>Through FBLA I prepared projects with teammates, divided the work, and met competition deadlines.</p></div>
+
+<h2>Skills I had before and what comes next</h2>
+<p>Before the internship I had Java and problem-solving from AP CSA, plus teamwork and presentation experience from FBLA. After high school, I hope to study computer engineering and do research in secure computation, the same field I am working in now with Ning Luo.</p>
+<p>I hope employers notice that I keep going when something is hard and that I ask for help early.</p>
+<a class="go" href="internship.html">See my internship</a>
+</article></div></main><script src="site.js"></script></body></html>

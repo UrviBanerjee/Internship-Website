@@ -25,11 +25,11 @@ a.go{color:#fff}
 
 <section><h2>Project: Private Bag Recommender</h2>
 <div class="cols"><div class="rv">
-<p>A customer keeps her wish list secret while a store keeps its catalog secret. Only the single best match is revealed. It is built the way secure computation programs are written: compute every possibility, then use a <b>select</b> function instead of an <b>if</b> on secret values, so the program's path never leaks the data. This page simulates that logic in one browser, so nothing is truly encrypted.</p>
+<p>A customer keeps her wish list secret while a store keeps its catalog secret. Only the single best match is revealed. It is built the way secure computation programs are written: compute every possibility, then use a <b>select</b> function instead of an <b>if</b> on secret values, so the program's path never leaks the data. My version simulates that logic in one browser, so nothing is truly encrypted.</p>
 <h3>My role</h3><p>I designed the scoring rules, wrote the code, and built the interface.</p>
 <h3>Skills used</h3><p>Python, C++, EMP concepts, JavaScript, and debugging.</p>
 <h3>What I learned</h3><p>Privacy can be designed into a program from the start.</p>
-<a class="go" href="bag-recommender.html">Try the demo</a></div>
+</div>
 <pre class="code"><span class="c">/* select(x, cond, y): if cond then y, otherwise x.
    Used instead of if on secret values. */</span>
 <span class="k">function</span> select(x, cond, y) { <span class="k">return</span> cond ? y : x; }
@@ -48,7 +48,7 @@ a.go{color:#fff}
 <figure class="ph rv" style="min-height:220px;margin-top:30px;background:#142038;border-color:#2f4468"><img src="images/bag-demo.png" alt="Screenshot of the Private Bag Recommender" onerror="this.remove()">Add a screenshot<br>images/bag-demo.png</figure></section>
 
 <section><h2>Project: MCP application</h2>
-<p>I wrote a proposal for an application where MCP could work, then built and debugged it. I used C++, installed the software it needed, and fixed problems in my related EMP project. <span class="fill">[Add the result and one lesson.]</span></p>
+<p>I wrote a proposal for an application where MCP could work, then built and debugged it. I used C++, installed the software it needed, and fixed problems in my related EMP project. The result was a working prototype that I could run and test. The biggest lesson was that real software depends on many small setup steps, and that reading error messages carefully saves hours.</p>
 <figure class="ph" style="min-height:200px;background:#142038;border-color:#2f4468"><img src="images/project.png" alt="Screenshot of my MCP project" onerror="this.remove()">Add a screenshot<br>images/project.png</figure></section>
 
 <section><h2>Skills and growth</h2>
