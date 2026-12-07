@@ -1,4 +1,4 @@
-const pages=[["index.html","Home"],["about.html","About Me"],["internship.html","Internship"],["journal.html","Journal"],["work.html","Work & Code"]];
+const pages=[["index.html","Home"],["about.html","About Me"],["internship.html","Internship"],["journal.html","Journal"],["resume.html","Resume"],["work.html","Work & Code"]];
 const here=location.pathname.split("/").pop()||"index.html";
 document.body.insertAdjacentHTML("afterbegin",'<header><b>U. Banerjee</b>'+pages.map(p=>`<a href="${p[0]}" class="${p[0]==here?"on":""}">${p[1]}</a>`).join("")+"</header>");
 document.body.insertAdjacentHTML("beforeend","<footer>&copy; 2026 Urvi Banerjee &middot; Senior Internship, The Grainger College of Engineering, University of Illinois Urbana-Champaign</footer>");
